@@ -65,7 +65,7 @@ func (d *Document) Redacted() *Document {
 		records[i] = prune(r, nil)
 	}
 	out := newDocument(records, d.inputWarnings)
-	out.Encoding = d.Encoding
+	out.Encoding, out.Format = d.Encoding, d.Format
 	out.Redactions = count
 	return out
 }

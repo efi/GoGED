@@ -265,6 +265,7 @@ type jsonStats struct {
 		Name      string `json:"name"`
 		Encoding  string `json:"encoding"`
 		Version   string `json:"gedcom_version,omitempty"`
+		Format    string `json:"format,omitempty"` // a format other than GEDCOM
 		CreatedBy string `json:"created_by,omitempty"`
 	} `json:"file"`
 	Individuals     int         `json:"individuals"`
@@ -304,6 +305,7 @@ func statsJSON(doc *gedcom.Document, name string) jsonStats {
 	s := genealogy.Compute(doc)
 	var j jsonStats
 	j.File.Name, j.File.Encoding, j.File.Version, j.File.CreatedBy = name, string(doc.Encoding), doc.Version, doc.SourceSoftware()
+	j.File.Format = doc.Format
 	j.Individuals, j.Males, j.Females, j.OtherSex = s.Individuals, s.Males, s.Females, s.OtherSex
 	j.Families, j.Events, j.Places, j.Sources = s.Families, s.Events, s.Places, s.Sources
 	j.EarliestYear, j.LatestYear, j.Generations = s.EarliestYear, s.LatestYear, s.Generations

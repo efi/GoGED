@@ -67,7 +67,8 @@ Usage:
 
 Add -json to a flag that prints to get the output as JSON.
 
-Use - as FILE to read from standard input.
+FILE is a GEDCOM file or a Gramps file (.gramps, .gpkg). Use - as FILE to
+read from standard input.
 
 Flags:
 `
@@ -585,6 +586,9 @@ func printStats(doc *gedcom.Document, name string, w io.Writer) {
 	fmt.Fprintf(w, "File:          %s (%s", name, doc.Encoding)
 	if doc.Version != "" {
 		fmt.Fprintf(w, ", GEDCOM %s", doc.Version)
+	}
+	if doc.Format != "" {
+		fmt.Fprintf(w, ", %s", doc.Format)
 	}
 	fmt.Fprintln(w, ")")
 	fmt.Fprintf(w, "Individuals:   %d (%d male, %d female, %d other/unknown)\n", s.Individuals, s.Males, s.Females, s.OtherSex)

@@ -37,6 +37,9 @@ type Document struct {
 	Warnings     []Warning
 	Encoding     Encoding
 	Version      string // HEAD.GEDC.VERS
+	// Format names a file format other than GEDCOM the document was read
+	// from, such as "Gramps XML 1.8.0"; empty for GEDCOM.
+	Format string
 	// Redactions counts the records and structures withheld by Redacted.
 	Redactions int
 

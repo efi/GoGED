@@ -49,6 +49,9 @@ func (m *Model) buildStats() {
 	if m.doc.Version != "" {
 		ls = append(ls, row("GEDCOM version", m.doc.Version))
 	}
+	if m.doc.Format != "" {
+		ls = append(ls, row("Format", m.doc.Format))
+	}
 	if sw := m.doc.SourceSoftware(); sw != "" {
 		ls = append(ls, row("Created by", sw))
 	}

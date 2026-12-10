@@ -24,6 +24,14 @@ func FuzzParse(f *testing.F) {
 	f.Add([]byte("0 HEAD\n0 @I1@ INDI\n1 FAMC @F1@\n1 FAMS @F1@\n0 @F1@ FAM\n1 HUSB @I1@\n1 CHIL @I1@\n"))
 	f.Add([]byte("\xff\xfe0\x00 \x00H\x00E\x00A\x00D\x00"))
 	f.Add([]byte("0 @I1@ INDI\n5 BIRT\n1 CONC x\n1 CONT y\nbad line\n"))
+	// Gramps XML takes another way in.
+	f.Add([]byte(`<database xmlns="http://gramps-project.org/xml/1.8.0/"><events><event handle="_e" id="E1"><type>Baptism</type>` +
+		`<daterange start="1700-03" stop="1701" cformat="Julian"/><place hlink="_p"/></event></events><people>` +
+		`<person handle="_a" id="I1"><gender>F</gender><name><first>A</first><surname prefix="van">B</surname></name>` +
+		`<eventref hlink="_e"/><childof hlink="_f"/></person><person handle="_b" id="I1"><gender>X</gender>` +
+		`<eventref hlink="_e" role="Godparent"/></person></people><families><family handle="_f" id="F1">` +
+		`<mother hlink="_b"/><childref hlink="_a" frel="Foster"/></family></families><places><placeobj handle="_p" id="P1">` +
+		`<pname value="Kirk"/><coord lat="52°9'N" long="-4.5"/><placeref hlink="_p"/></placeobj></places></database>`))
 	f.Fuzz(func(t *testing.T, data []byte) {
 		doc, err := ParseBytes(data)
 		if err != nil {

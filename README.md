@@ -1,6 +1,7 @@
 # goged
 
-A fast terminal browser for [GEDCOM](https://gedcom.io/) genealogy files.
+A fast terminal browser for [GEDCOM](https://gedcom.io/) genealogy files,
+and for those of [Gramps](https://gramps-project.org/).
 Search people by name and any other property, read their life events in
 order, jump between relatives, and explore pedigree and descendant trees and
 the lifespans of a family — from the keyboard, or with the mouse.
@@ -146,6 +147,32 @@ The screenshots below use the [GEDCOM-L sample file](testdata/Muster_GEDCOM_UTF-
   fostering (`PEDI`, per parent through
   `ADOP`.`FAMC`.`ADOP` or `_FREL`/`_MREL`) and custom `_TAGS`; any custom tag
   with a date or place is treated as an event.
+- GEDCOM compressed with gzip is read as it is.
+
+### Gramps files
+
+Gramps XML files (`.gramps`, compressed or not) and Gramps packages
+(`.gpkg`) open like GEDCOM files, recognized by their content: in the
+browser, in the batch flags, with `-serve`, and when they change on disk.
+`-diff` compares two versions of the same Gramps file.
+
+- People, names (titles, call names, nicknames, several surnames with their
+  prefixes and connectors, alternate names and their types), families with
+  each child's relation to each parent, sources, citations and notes.
+- Places keep their hierarchy: events name them in full ("Leeds, Yorkshire,
+  England"), and each is a place record with its names, type, coordinates
+  (decimal or in degrees, minutes and seconds) and superior places.
+- Dates in every form Gramps writes, in the Julian, Hebrew and French
+  Republican calendars too; dates in other calendars and text dates are
+  kept as text.
+- Gramps shares an event among the people it involves, each with a role:
+  the principal people and the family have it, and godparents, witnesses
+  and the like are associated with it, as in the person view's
+  associations. Someone who only took part in an event of people who are
+  not in the file has it as "Baptism (godparent)" and the like.
+- Private data is withheld as in GEDCOM files, unless `-show-restricted`.
+- LDS ordinances, addresses (as residences), attributes, media and
+  repositories are read too; tags and bookmarks are not.
 
 ## Installation
 
@@ -176,6 +203,7 @@ goged family.ged                 # open the browser
 goged -person I42 family.ged     # open the browser at a person
 goged -no-mouse family.ged       # leave the mouse to the terminal
 cat family.ged | goged -         # read from standard input
+goged family.gramps              # a Gramps file (see below)
 goged -serve 8080 family.ged     # serve it to web browsers (see below)
 ```
 

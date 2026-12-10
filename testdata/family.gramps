@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE database PUBLIC "-//Gramps//DTD Gramps XML 1.8.0//EN"
+"http://gramps-project.org/xml/1.8.0/grampsxml.dtd">
+<database xmlns="http://gramps-project.org/xml/1.8.0/">
+  <header>
+    <created date="2026-12-10" version="5.2.4"/>
+    <researcher>
+      <resname>goged</resname>
+    </researcher>
+  </header>
+  <events>
+    <event handle="_e1" change="1796860800" id="E1">
+      <type>Birth</type>
+      <dateval val="1790-03-12"/>
+      <place hlink="_p4"/>
+      <description></description>
+      <citationref hlink="_c1"/>
+    </event>
+    <event handle="_e2" change="1796860800" id="E2">
+      <type>Occupation</type>
+      <description>Weaver</description>
+    </event>
+    <event handle="_e3" change="1796860800" id="E3">
+      <type>Death</type>
+      <dateval val="1850-01-04"/>
+      <place hlink="_p4"/>
+      <description></description>
+      <attribute type="Cause" value="Consumption"/>
+    </event>
+    <event handle="_e4" change="1796860800" id="E4">
+      <type>Burial</type>
+      <dateval val="1850-01-08"/>
+      <place hlink="_p5"/>
+      <description></description>
+    </event>
+    <event handle="_e5" change="1796860800" id="E5">
+      <type>Birth</type>
+      <dateval val="1795" type="about"/>
+      <place hlink="_p7"/>
+      <description></description>
+    </event>
+    <event handle="_e6" change="1796860800" id="E6">
+      <type>Death</type>
+      <dateval val="1860"/>
+      <place hlink="_p4"/>
+      <description></description>
+    </event>
+    <event handle="_e7" change="1796860800" id="E7">
+      <type>Birth</type>
+      <dateval val="1817-02-02"/>
+      <place hlink="_p4"/>
+      <description></description>
+    </event>
+    <event handle="_e8" change="1796860800" id="E8">
+      <type>Christening</type>
+      <dateval val="1817-02-10"/>
+      <place hlink="_p6"/>
+      <description></description>
+    </event>
+    <event handle="_e9" change="1796860800" id="E9">
+      <type>Occupation</type>
+      <datespan start="1835" stop="1870"/>
+      <description>Mill worker</description>
+    </event>
+    <event handle="_e10" change="1796860800" id="E10">
+      <type>Census</type>
+      <dateval val="1851-03-30"/>
+      <place hlink="_p9"/>
+      <description></description>
+      <citationref hlink="_c2"/>
+    </event>
+    <event handle="_e11" change="1796860800" id="E11">
+      <type>Death</type>
+      <dateval val="1880"/>
+      <place hlink="_p9"/>
+      <description></description>
+    </event>
+    <event handle="_e12" change="1796860800" id="E12">
+      <type>Birth</type>
+      <dateval val="1819"/>
+      <place hlink="_p4"/>
+      <description></description>
+    </event>
+    <event handle="_e13" change="1796860800" id="E13">
+      <type>Death</type>
+      <dateval val="1899"/>
+      <description></description>
+    </event>
+    <event handle="_e14" change="1796860800" id="E14">
+      <type>Birth</type>
+      <dateval val="1820"/>
+      <description></description>
+    </event>
+    <event handle="_e15" change="1796860800" id="E15">
+      <type>Death</type>
+      <dateval val="1845"/>
+      <place hlink="_p9"/>
+      <description></description>
+    </event>
+    <event handle="_e16" change="1796860800" id="E16">
+      <type>Birth</type>
+      <dateval val="1825"/>
+      <description></description>
+    </event>
+    <event handle="_e17" change="1796860800" id="E17">
+      <type>Death</type>
+      <dateval val="1890"/>
+      <description></description>
+    </event>
+    <event handle="_e18" change="1796860800" id="E18">
+      <type>Birth</type>
+      <dateval val="1842-05-05"/>
+      <place hlink="_p9"/>
+      <description></description>
+    </event>
+    <event handle="_e19" change="1796860800" id="E19">
+      <type>Occupation</type>
+      <description>Engineer</description>
+    </event>
+    <event handle="_e20" change="1796860800" id="E20">
+      <type>Death</type>
+      <dateval val="1910"/>
+      <description></description>
+    </event>
+    <event handle="_e21" change="1796860800" id="E21">
+      <type>Birth</type>
+      <dateval val="1848"/>
+      <place hlink="_p9"/>
+      <description></description>
+    </event>
+    <event handle="_e22" change="1796860800" id="E22">
+      <type>Birth</type>
+      <dateval val="1850"/>
+      <description></description>
+    </event>
+    <event handle="_e23" change="1796860800" id="E23">
+      <type>Death</type>
+      <dateval val="1851"/>
+      <description></description>
+    </event>
+    <event handle="_e24" change="1796860800" id="E24">
+      <type>Birth</type>
+      <dateval val="1815"/>
+      <description></description>
+    </event>
+    <event handle="_e25" change="1796860800" id="E25">
+      <type>Birth</type>
+      <dateval val="1840"/>
+      <description></description>
+    </event>
+    <event handle="_e26" change="1796860800" id="E26">
+      <type>Birth</type>
+      <dateval val="1842"/>
+      <description></description>
+    </event>
+    <event handle="_e27" change="1796860800" id="E27">
+      <type>Birth</type>
+      <dateval val="1844"/>
+      <description></description>
+    </event>
+    <event handle="_e28" change="1796860800" id="E28">
+      <type>Birth</type>
+      <dateval val="1866"/>
+      <place hlink="_p10"/>
+      <description></description>
+    </event>
+    <event handle="_e29" change="1796860800" id="E29">
+      <type>Military Service</type>
+      <datespan start="1914" stop="1918"/>
+      <place hlink="_p12"/>
+      <description></description>
+    </event>
+    <event handle="_e30" change="1796860800" id="E30">
+      <type>Death</type>
+      <dateval val="1940"/>
+      <description></description>
+    </event>
+    <event handle="_e31" change="1796860800" id="E31">
+      <type>Birth</type>
+      <dateval val="1845"/>
+      <place hlink="_p14"/>
+      <description></description>
+    </event>
+    <event handle="_e32" change="1796860800" id="E32">
+      <type>Immigration</type>
+      <dateval val="1866"/>
+      <place hlink="_p8"/>
+      <description></description>
+    </event>
+    <event handle="_e33" change="1796860800" id="E33">
+      <type>Birth</type>
+      <dateval val="1872"/>
+      <description></description>
+    </event>
+    <event handle="_e34" change="1796860800" id="E34">
+      <type>Birth</type>
+      <dateval val="1841"/>
+      <description></description>
+    </event>
+    <event handle="_e35" change="1796860800" id="E35">
+      <type>Birth</type>
+      <dateval val="1863"/>
+      <description></description>
+    </event>
+    <event handle="_e36" change="1796860800" id="E36">
+      <type>Emigration</type>
+      <dateval val="1905"/>
+      <place hlink="_p11"/>
+      <description></description>
+    </event>
+    <event handle="_e37" change="1796860800" id="E37">
+      <type>Immigration</type>
+      <dateval val="1905"/>
+      <place hlink="_p17"/>
+      <description></description>
+    </event>
+    <event handle="_e38" change="1796860800" id="E38">
+      <type>Birth</type>
+      <dateval val="1868"/>
+      <description></description>
+    </event>
+    <event handle="_e39" change="1796860800" id="E39">
+      <type>Birth</type>
+      <dateval val="1891"/>
+      <description></description>
+    </event>
+    <event handle="_e40" change="1796860800" id="E40">
+      <type>Birth</type>
+      <dateval val="1893"/>
+      <description></description>
+    </event>
+    <event handle="_e41" change="1796860800" id="E41">
+      <type>Birth</type>
+      <dateval val="1865"/>
+      <description></description>
+    </event>
+    <event handle="_e42" change="1796860800" id="E42">
+      <type>Birth</type>
+      <dateval val="1889"/>
+      <description></description>
+    </event>
+    <event handle="_e43" change="1796860800" id="E43">
+      <type>Birth</type>
+      <dateval val="1895"/>
+      <description></description>
+    </event>
+    <event handle="_e44" change="1796860800" id="E44">
+      <type>Death</type>
+      <dateval val="1895"/>
+      <description></description>
+    </event>
+    <event handle="_e45" change="1796860800" id="E45">
+      <type>Marriage</type>
+      <dateval val="1815-06-15"/>
+      <place hlink="_p4"/>
+      <description></description>
+    </event>
+    <event handle="_e46" change="1796860800" id="E46">
+      <type>Marriage</type>
+      <dateval val="1840"/>
+      <place hlink="_p9"/>
+      <description></description>
+    </event>
+    <event handle="_e47" change="1796860800" id="E47">
+      <type>Marriage</type>
+      <dateval val="1847"/>
+      <description></description>
+    </event>
+    <event handle="_e48" change="1796860800" id="E48">
+      <type>Marriage</type>
+      <dateval val="1838"/>
+      <description></description>
+    </event>
+    <event handle="_e49" change="1796860800" id="E49">
+      <type>Marriage</type>
+      <dateval val="1865"/>
+      <description></description>
+    </event>
+    <event handle="_e50" change="1796860800" id="E50">
+      <type>Marriage</type>
+      <dateval val="1870"/>
+      <description></description>
+    </event>
+    <event handle="_e51" change="1796860800" id="E51">
+      <type>Divorce</type>
+      <dateval val="1885"/>
+      <description></description>
+    </event>
+    <event handle="_e52" change="1796860800" id="E52">
+      <type>Marriage</type>
+      <dateval val="1862"/>
+      <description></description>
+    </event>
+    <event handle="_e53" change="1796860800" id="E53">
+      <type>Marriage</type>
+      <dateval val="1890"/>
+      <description></description>
+    </event>
+    <event handle="_e54" change="1796860800" id="E54">
+      <type>Marriage</type>
+      <dateval val="1888"/>
+      <place hlink="_p4"/>
+      <description></description>
+    </event>
+  </events>
+  <people>
+    <person handle="_i1" change="1796860800" id="I1">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>William</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e1" role="Primary"/>
+      <eventref hlink="_e2" role="Primary"/>
+      <eventref hlink="_e3" role="Primary"/>
+      <eventref hlink="_e4" role="Primary"/>
+      <parentin hlink="_f1"/>
+      <noteref hlink="_n1"/>
+    </person>
+    <person handle="_i2" change="1796860800" id="I2">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Elizabeth</first>
+        <surname>Brown</surname>
+      </name>
+      <eventref hlink="_e5" role="Primary"/>
+      <eventref hlink="_e6" role="Primary"/>
+      <parentin hlink="_f1"/>
+    </person>
+    <person handle="_i3" change="1796860800" id="I3">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>John</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e7" role="Primary"/>
+      <eventref hlink="_e8" role="Primary"/>
+      <eventref hlink="_e9" role="Primary"/>
+      <eventref hlink="_e10" role="Primary"/>
+      <eventref hlink="_e11" role="Primary"/>
+      <childof hlink="_f1"/>
+      <parentin hlink="_f2"/>
+      <parentin hlink="_f3"/>
+      <noteref hlink="_n2"/>
+    </person>
+    <person handle="_i4" change="1796860800" id="I4">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Mary</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e12" role="Primary"/>
+      <eventref hlink="_e13" role="Primary"/>
+      <childof hlink="_f1"/>
+      <parentin hlink="_f4"/>
+    </person>
+    <person handle="_i5" change="1796860800" id="I5">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Ann</first>
+        <surname>Taylor</surname>
+      </name>
+      <eventref hlink="_e14" role="Primary"/>
+      <eventref hlink="_e15" role="Primary"/>
+      <parentin hlink="_f2"/>
+    </person>
+    <person handle="_i6" change="1796860800" id="I6">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Sarah</first>
+        <surname>White</surname>
+      </name>
+      <eventref hlink="_e16" role="Primary"/>
+      <eventref hlink="_e17" role="Primary"/>
+      <parentin hlink="_f3"/>
+    </person>
+    <person handle="_i7" change="1796860800" id="I7">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Thomas</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e18" role="Primary"/>
+      <eventref hlink="_e19" role="Primary"/>
+      <eventref hlink="_e20" role="Primary"/>
+      <childof hlink="_f2"/>
+      <parentin hlink="_f5"/>
+    </person>
+    <person handle="_i8" change="1796860800" id="I8">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Emma</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e21" role="Primary"/>
+      <childof hlink="_f3"/>
+      <parentin hlink="_f6"/>
+    </person>
+    <person handle="_i9" change="1796860800" id="I9">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>George</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e22" role="Primary"/>
+      <eventref hlink="_e23" role="Primary"/>
+      <childof hlink="_f3"/>
+    </person>
+    <person handle="_i10" change="1796860800" id="I10">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Robert</first>
+        <surname>Jones</surname>
+      </name>
+      <eventref hlink="_e24" role="Primary"/>
+      <parentin hlink="_f4"/>
+    </person>
+    <person handle="_i11" change="1796860800" id="I11">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Henry</first>
+        <surname>Jones</surname>
+      </name>
+      <eventref hlink="_e25" role="Primary"/>
+      <childof hlink="_f4"/>
+      <parentin hlink="_f7"/>
+    </person>
+    <person handle="_i12" change="1796860800" id="I12">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Alice</first>
+        <surname>Jones</surname>
+      </name>
+      <eventref hlink="_e26" role="Primary"/>
+      <childof hlink="_f4"/>
+    </person>
+    <person handle="_i13" change="1796860800" id="I13">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Jane</first>
+        <surname>Doe</surname>
+      </name>
+      <name alt="1" type="Married Name">
+        <first>Jane</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e27" role="Primary"/>
+      <parentin hlink="_f5"/>
+    </person>
+    <person handle="_i14" change="1796860800" id="I14">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Arthur</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e28" role="Primary"/>
+      <eventref hlink="_e29" role="Primary"/>
+      <eventref hlink="_e30" role="Primary"/>
+      <childof hlink="_f5"/>
+      <parentin hlink="_f8"/>
+    </person>
+    <person handle="_i15" change="1796860800" id="I15">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Friedrich</first>
+        <surname>Müller</surname>
+      </name>
+      <name alt="1" type="Also Known As">
+        <first>Frederick</first>
+        <surname>Miller</surname>
+      </name>
+      <eventref hlink="_e31" role="Primary"/>
+      <eventref hlink="_e32" role="Primary"/>
+      <parentin hlink="_f6"/>
+    </person>
+    <person handle="_i16" change="1796860800" id="I16">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Edith</first>
+        <surname>Miller</surname>
+      </name>
+      <eventref hlink="_e33" role="Primary"/>
+      <childof hlink="_f6"/>
+    </person>
+    <person handle="_i17" change="1796860800" id="I17">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Clara</first>
+        <surname>Green</surname>
+      </name>
+      <eventref hlink="_e34" role="Primary"/>
+      <parentin hlink="_f7"/>
+    </person>
+    <person handle="_i18" change="1796860800" id="I18">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Walter</first>
+        <surname>Jones</surname>
+      </name>
+      <eventref hlink="_e35" role="Primary"/>
+      <eventref hlink="_e36" role="Primary"/>
+      <eventref hlink="_e37" role="Primary"/>
+      <childof hlink="_f7"/>
+      <parentin hlink="_f9"/>
+    </person>
+    <person handle="_i19" change="1796860800" id="I19">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Lucy</first>
+        <surname>King</surname>
+      </name>
+      <eventref hlink="_e38" role="Primary"/>
+      <parentin hlink="_f8"/>
+    </person>
+    <person handle="_i20" change="1796860800" id="I20">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Harold</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e39" role="Primary"/>
+      <childof hlink="_f8"/>
+    </person>
+    <person handle="_i21" change="1796860800" id="I21">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Rose</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e40" role="Primary"/>
+      <childof hlink="_f8"/>
+    </person>
+    <person handle="_i22" change="1796860800" id="I22">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Grace</first>
+        <surname>Hill</surname>
+      </name>
+      <eventref hlink="_e41" role="Primary"/>
+      <parentin hlink="_f9"/>
+    </person>
+    <person handle="_i23" change="1796860800" id="I23">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Dorothy</first>
+        <surname>Jones</surname>
+      </name>
+      <eventref hlink="_e42" role="Primary"/>
+      <childof hlink="_f9"/>
+    </person>
+    <person handle="_i24" change="1796860800" id="I24">
+      <gender>U</gender>
+      <name type="Birth Name">
+        <first>Infant</first>
+        <surname>Smith</surname>
+      </name>
+      <eventref hlink="_e43" role="Primary"/>
+      <eventref hlink="_e44" role="Primary"/>
+      <childof hlink="_f8"/>
+    </person>
+  </people>
+  <families>
+    <family handle="_f1" change="1796860800" id="F1">
+      <rel type="Married"/>
+      <father hlink="_i1"/>
+      <mother hlink="_i2"/>
+      <eventref hlink="_e45" role="Family"/>
+      <childref hlink="_i3"/>
+      <childref hlink="_i4"/>
+    </family>
+    <family handle="_f2" change="1796860800" id="F2">
+      <rel type="Married"/>
+      <father hlink="_i3"/>
+      <mother hlink="_i5"/>
+      <eventref hlink="_e46" role="Family"/>
+      <childref hlink="_i7"/>
+    </family>
+    <family handle="_f3" change="1796860800" id="F3">
+      <rel type="Married"/>
+      <father hlink="_i3"/>
+      <mother hlink="_i6"/>
+      <eventref hlink="_e47" role="Family"/>
+      <childref hlink="_i8"/>
+      <childref hlink="_i9"/>
+    </family>
+    <family handle="_f4" change="1796860800" id="F4">
+      <rel type="Married"/>
+      <father hlink="_i10"/>
+      <mother hlink="_i4"/>
+      <eventref hlink="_e48" role="Family"/>
+      <childref hlink="_i11"/>
+      <childref hlink="_i12"/>
+    </family>
+    <family handle="_f5" change="1796860800" id="F5">
+      <rel type="Married"/>
+      <father hlink="_i7"/>
+      <mother hlink="_i13"/>
+      <eventref hlink="_e49" role="Family"/>
+      <childref hlink="_i14"/>
+    </family>
+    <family handle="_f6" change="1796860800" id="F6">
+      <rel type="Married"/>
+      <father hlink="_i15"/>
+      <mother hlink="_i8"/>
+      <eventref hlink="_e50" role="Family"/>
+      <eventref hlink="_e51" role="Family"/>
+      <childref hlink="_i16"/>
+    </family>
+    <family handle="_f7" change="1796860800" id="F7">
+      <rel type="Married"/>
+      <father hlink="_i11"/>
+      <mother hlink="_i17"/>
+      <eventref hlink="_e52" role="Family"/>
+      <childref hlink="_i18"/>
+    </family>
+    <family handle="_f8" change="1796860800" id="F8">
+      <rel type="Married"/>
+      <father hlink="_i14"/>
+      <mother hlink="_i19"/>
+      <eventref hlink="_e53" role="Family"/>
+      <childref hlink="_i20"/>
+      <childref hlink="_i21" mrel="Adopted" frel="Adopted"/>
+      <childref hlink="_i24"/>
+    </family>
+    <family handle="_f9" change="1796860800" id="F9">
+      <rel type="Married"/>
+      <father hlink="_i18"/>
+      <mother hlink="_i22"/>
+      <eventref hlink="_e54" role="Family"/>
+      <childref hlink="_i23"/>
+    </family>
+  </families>
+  <citations>
+    <citation handle="_c1" change="1796860800" id="C1">
+      <page>Baptisms 1790, folio 12</page>
+      <confidence>2</confidence>
+      <sourceref hlink="_s1"/>
+    </citation>
+    <citation handle="_c2" change="1796860800" id="C2">
+      <page>HO107/2229 folio 316</page>
+      <confidence>2</confidence>
+      <sourceref hlink="_s2"/>
+    </citation>
+  </citations>
+  <sources>
+    <source handle="_s1" change="1796860800" id="S1">
+      <stitle>Parish register of St Peter, Leeds</stitle>
+      <sauthor>Church of England</sauthor>
+    </source>
+    <source handle="_s2" change="1796860800" id="S2">
+      <stitle>1851 Census of England and Wales</stitle>
+      <spubinfo>The National Archives</spubinfo>
+    </source>
+  </sources>
+  <places>
+    <placeobj handle="_p1" change="1796860800" id="P1" type="Country">
+      <pname value="England"/>
+    </placeobj>
+    <placeobj handle="_p2" change="1796860800" id="P2" type="County">
+      <pname value="Yorkshire"/>
+      <placeref hlink="_p1"/>
+    </placeobj>
+    <placeobj handle="_p3" change="1796860800" id="P3" type="County">
+      <pname value="Lancashire"/>
+      <placeref hlink="_p1"/>
+    </placeobj>
+    <placeobj handle="_p4" change="1796860800" id="P4" type="City">
+      <pname value="Leeds"/>
+      <coord long="-1.5492" lat="53.7997"/>
+      <placeref hlink="_p2"/>
+    </placeobj>
+    <placeobj handle="_p5" change="1796860800" id="P5" type="Cemetery">
+      <pname value="St Peter's Churchyard"/>
+      <coord long="-1.5378" lat="53.7963"/>
+      <placeref hlink="_p4"/>
+    </placeobj>
+    <placeobj handle="_p6" change="1796860800" id="P6" type="Church">
+      <pname value="St Peter's"/>
+      <coord long="-1.5381" lat="53.7962"/>
+      <placeref hlink="_p4"/>
+    </placeobj>
+    <placeobj handle="_p7" change="1796860800" id="P7" type="City">
+      <pname value="York"/>
+      <coord long="-1.0815" lat="53.9590"/>
+      <placeref hlink="_p2"/>
+    </placeobj>
+    <placeobj handle="_p8" change="1796860800" id="P8" type="City">
+      <pname value="Hull"/>
+      <coord long="-0.3367" lat="53.7457"/>
+      <placeref hlink="_p2"/>
+    </placeobj>
+    <placeobj handle="_p9" change="1796860800" id="P9" type="City">
+      <pname value="Manchester"/>
+      <coord long="-2.2426" lat="53.4808"/>
+      <placeref hlink="_p3"/>
+    </placeobj>
+    <placeobj handle="_p10" change="1796860800" id="P10" type="City">
+      <pname value="Salford"/>
+      <coord long="-2.2901" lat="53.4875"/>
+      <placeref hlink="_p3"/>
+    </placeobj>
+    <placeobj handle="_p11" change="1796860800" id="P11" type="City">
+      <pname value="Liverpool"/>
+      <coord long="-2.9916" lat="53.4084"/>
+      <placeref hlink="_p3"/>
+    </placeobj>
+    <placeobj handle="_p12" change="1796860800" id="P12" type="Country">
+      <pname value="France"/>
+    </placeobj>
+    <placeobj handle="_p13" change="1796860800" id="P13" type="State">
+      <pname value="Preußen"/>
+    </placeobj>
+    <placeobj handle="_p14" change="1796860800" id="P14" type="City">
+      <pname value="Köln"/>
+      <coord long="6.9603" lat="50.9375"/>
+      <placeref hlink="_p13"/>
+    </placeobj>
+    <placeobj handle="_p15" change="1796860800" id="P15" type="Country">
+      <pname value="Canada"/>
+    </placeobj>
+    <placeobj handle="_p16" change="1796860800" id="P16" type="Province">
+      <pname value="Ontario"/>
+      <placeref hlink="_p15"/>
+    </placeobj>
+    <placeobj handle="_p17" change="1796860800" id="P17" type="City">
+      <pname value="Toronto"/>
+      <coord long="-79.3832" lat="43.6532"/>
+      <placeref hlink="_p16"/>
+    </placeobj>
+  </places>
+  <notes>
+    <note handle="_n1" change="1796860800" id="N1" type="Person Note">
+      <text>William was a hand-loom weaver in the parish of St Peter, Leeds.
+His will was proved at York in 1850.</text>
+    </note>
+    <note handle="_n2" change="1796860800" id="N2" type="Person Note">
+      <text>John moved to Manchester around 1839 to work in the cotton mills.
+He married twice.</text>
+    </note>
+  </notes>
+</database>

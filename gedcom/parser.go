@@ -48,8 +48,16 @@ func ParseString(s string) (*Document, error) {
 }
 
 // ParseBytes detects the character encoding of data, decodes it and parses
-// it into a Document.
+// it into a Document. Gramps XML (.gramps, and Gramps packages, .gpkg) is
+// read as well, and GEDCOM compressed with gzip.
 func ParseBytes(data []byte) (*Document, error) {
+	data, err := unpack(data)
+	if err != nil {
+		return nil, err
+	}
+	if grampsXML(data) {
+		return parseGramps(data)
+	}
 	text, enc, encWarnings := Decode(data)
 	records, warnings := parseRecords(text)
 	if len(records) == 0 {

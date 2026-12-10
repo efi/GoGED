@@ -547,3 +547,31 @@ func TestMusterFile(t *testing.T) {
 		}
 	}
 }
+
+// Gramps files are read like GEDCOM files.
+func TestGrampsFile(t *testing.T) {
+	gramps := filepath.Join("testdata", "family.gramps")
+	for _, args := range [][]string{
+		{"-q", "surname:jones born:<1850"},
+		{"-tree", "I14", "-gen", "3"},
+		{"-timeline", "I3"},
+		{"-relate", "I20,I23"},
+	} {
+		want := runCLI(t, "", append(args, sample)...)
+		got := runCLI(t, "", append(args, gramps)...)
+		if got.code != 0 || got.stdout != want.stdout {
+			t.Errorf("%v: exit %d\n%s\nwant\n%s", args, got.code, got.stdout, want.stdout)
+		}
+	}
+	if r := runCLI(t, "", "-stats", gramps); !strings.Contains(r.stdout, "File:          family.gramps (UTF-8, Gramps XML 1.8.0)") {
+		t.Errorf("stats:\n%s", r.stdout)
+	}
+	// The browser opens it and can load it again.
+	r := runCLI(t, "", gramps)
+	if r.code != 0 || r.tui == nil || r.tui.Load == nil {
+		t.Fatalf("exit %d, %s", r.code, r.stderr)
+	}
+	if sh, err := r.tui.Load(); err != nil || sh.Doc().Format != "Gramps XML 1.8.0" {
+		t.Errorf("load: %v", err)
+	}
+}

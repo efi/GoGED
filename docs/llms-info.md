@@ -140,6 +140,30 @@ packages.
 - **Parser** (`parser.go`, `line.go`): lenient. Problems become `Warning`s
   instead of errors. CONT/CONC are merged into the value; the only error is
   `ErrNoRecords`.
+- **Gramps XML** (`gramps.go`, asked for by the user): `ParseBytes` first
+  undoes gzip and a .gpkg tar (data.gramps, gzipped once more), then
+  recognizes Gramps XML by `<database` with a gramps-project.org namespace
+  and turns it into the GEDCOM node tree `newDocument` builds the model
+  from, so everything works unchanged. Format facts were checked against
+  Gramps master (grampsxml.dtd 1.8.0, exportxml.py, gen/lib/*type.py):
+  handles "_…" link everything, the Gramps ID becomes the xref (the handle
+  if missing or taken); dates `dateval` val "YYYY-MM-DD" with "????"/"??"
+  for unknown parts, type before/after/about/from/to, quality
+  estimated/calculated, cformat calendar names; types are English strings
+  ("Birth", "Godparent", "Birth Name"); an omitted mrel/frel means Birth.
+  Mapping: places → `_LOC` records with NAME/TYPE/MAP/`_LOC` superiors and
+  events' PLAC as the full name up the first placeref (ptitle if no
+  superiors); shared events → a copy for each principal (role
+  Primary/Bride/Groom/Family), other roles → ASSO with RELA on those
+  copies (Father/Mother/Parent/Child skipped), no principal → EVEN
+  "Type (role)"; Gramps-generated descriptions ("Birth of …") dropped,
+  others kept as TYPE or the attribute's value; childref rels →
+  CHIL._FREL/_MREL, PEDI when equal; priv="1" → RESN privacy; change →
+  CHAN in UTC; citations → SOUR with PAGE, DATA DATE and "Source text"
+  notes as DATA TEXT. `Document.Format` names the format (stats, JSON).
+  testdata/family.gramps is family.ged as Gramps writes it (generated from
+  a table): tui's `TestGrampsPersonPages` checks every person page reads
+  the same, gedcom's `TestGrampsSample` a dump of the model.
 - **Charsets** (`decode.go`, `ansel.go`): BOM, UTF-16, ANSEL with combining
   marks (a dangling diacritic is dropped), CP1252, Latin-1, CP437/850 and
   MacRoman. Detection uses the HEAD.CHAR value and the bytes themselves.
@@ -874,6 +898,12 @@ title badge's colors.
   - The Hebrew calendar epoch was off by one.
   - "0 JAN 1850" was accepted; days ≤ 0 are now rejected.
   - Approximate ages were truncated instead of rounded.
+- **The fuzz engine stalls** (Go 1.24, this machine): after a few seconds
+  `FuzzParse` can stop at "0/sec" while the worker spins, once certain
+  inputs are in the cached corpus. A watchdog in the fuzz function showed
+  no call running even a second, and every cached input runs in
+  milliseconds, so it is the engine; `go clean -fuzzcache` gets a run
+  going again.
 - **Terminalizer:**
   - `terminalizer generate` is not implemented in 0.12.0; it only prints a
     message.
